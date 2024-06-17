@@ -1,9 +1,9 @@
-Welcome to the intellistar-emulator49 wiki!
+#  Welcome to the intellistar-emulator49 status page!
 
 
 
 
-current status:
+##  current status:
 
 emulator: Up
 
